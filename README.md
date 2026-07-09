@@ -1,3 +1,1 @@
-hhhtest ho hai
-test
-test cases made
+This is a readme file. 
